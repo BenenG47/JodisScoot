@@ -114,4 +114,4 @@ Your settings are remembered. *Back to the defaults* resets them.
 - **Sounds:** engine, brakes, horn and puff from [Pixabay](https://pixabay.com). **Metal textures:** [ambientCG](https://ambientcg.com).
 - **[Claude](https://claude.ai)**: for doing most of the work.
 
-Also on [Nexus](https://www.nexusmods.com/thekillingantidote/mods/1192).
+Also on [Nexus](https://www.nexusmods.com/thekillingantidote/mods/1192) and the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853625604).
