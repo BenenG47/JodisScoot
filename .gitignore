@@ -1,0 +1,9 @@
+# Release files and pasted texts stay out of the repo (the pak ships only in the release zip, like Jodi's Sky)
+*.pak
+*.zip
+NEXUS_*.txt
+RELEASE_STEPS_*.md
+RELEASE_NOTES_*.md
+images/originals/
+# Ben's full-size screenshots (Steam page pictures are made from them); the README uses the small copies in images/readme/
+images/*.png
