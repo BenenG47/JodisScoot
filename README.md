@@ -1,4 +1,4 @@
-# Jodi's Scoot - Capsule 47 1.8
+# Jodi's Scoot - Capsule 47 1.9
 
 ![Jodi on a rooftop with her rifle on her shoulder, the scooter parked next to her](images/readme/banner.jpg)
 
@@ -83,8 +83,9 @@ Everything is on one page in AltUI's **Mods** tab, and every heading folds.
 
 - **Buttons:** *Give 3 capsules*, *Get off the scooter*, *Put Jodi straight* (if she ever ends up tilted), *Back to the defaults*.
 - **Controls:** reverse steering, when wall rides start, the slam, horn and happy-line keys.
-- **Scooter:** drifting, floating during the air boost, being knocked off by a zombie grab, the HyperBox bag, the yellow outline, tyre marks, and how long the scooter waits before it puffs away.
-- **Camera:** Jodi's own camera or the scooter's, inverted up / down, distance.
+- **Speed & handling:** cruise and boost speed, acceleration, turn rate, hop height.
+- **Scooter:** drifting, floating during the air boost, being knocked off by a zombie grab, ram and slam damage and how far zombies fly, the HyperBox bag, the yellow outline, tyre marks, and how long the scooter waits before it puffs away.
+- **Camera:** Jodi's own camera or the scooter's, inverted up / down, distance, height, turn speed.
 - **Jodi:** how much her breasts follow the bumps and landings, and how smoothly.
 - **Sound & light:** volumes for everything, the engine, the cracks and the backfire pops; blinkers; brake light; exhaust flames; headlight flicker.
 - **Followers:** their scooters' colours, leaning and breast sway, how smoothly their breasts follow, distance behind and to the side, headlights.
@@ -92,7 +93,7 @@ Everything is on one page in AltUI's **Mods** tab, and every heading folds.
 
 Your settings are remembered. *Back to the defaults* resets them.
 
-**Settings guide (PDF):** every setting explained, heading by heading - [JodisScoot_1.8_Settings_Guide.pdf](JodisScoot_1.8_Settings_Guide.pdf).
+**Settings guide (PDF):** every setting explained, heading by heading - [JodisScoot_1.9_Settings_Guide.pdf](JodisScoot_1.9_Settings_Guide.pdf).
 
 ![Jodi riding at night, headlight on, past the city towers](images/readme/night.jpg)
 
