@@ -2,7 +2,7 @@
 
 ![Jodi on a rooftop with her rifle on her shoulder, the scooter parked next to her](images/readme/banner.jpg)
 
-**Jodi throws a tiny capsule, BOM!!, and a cute steampunk scooter is standing there. One wheel, two exhausts, zero brakes on common sense. Ride up walls, drift, boost through the air, slam down on zombies. When you're done it goes POF! and the capsule is back in her bag.**
+**Jodi throws a tiny capsule, and BOM!!, a cute steampunk scooter is standing there. One wheel, two exhausts, zero brakes on common sense. Ride up walls, drift, boost through the air, slam down on zombies. When you're done it goes POF! and the capsule is back in her bag.**
 
 ---
 
@@ -13,10 +13,10 @@
 - **Drifting:** land with A or D held and she drifts. The longer you hold the turn, the bigger the boost when you let go (3 levels).
 - **Air boost:** press Shift in the air for an extra push, with flames out of both exhausts.
 - **Zombies are in the way:** ram them, land on their heads, or slam down from the air. The shockwave throws everyone around you, and a slam right on a head pops it.
-- **It's still the apocalypse:** ramming a zombie on the ground hurts Jodi a little too, and a grab knocks her off the scooter.
+- **Don't let your guard down:** ramming into a zombie without jumping hurts Jodi a little too, and a grab knocks her off the scooter.
 - **Jodi really rides it:** hands on the grips, feet on the pegs. She leans, stands up, tucks down for a slam and has things to say about it.
 - **A bag that is your HyperBox:** stand behind the scooter and hold Use on the bag to open your storage, anywhere.
-- **Your followers ride too:** followers from AltUI's Followers tab get a scooter of their own when Jodi rides hers (each in its own colours) and follow her in a V, hopping and climbing after her. One that gets stuck puffs back into her place.
+- **Your followers ride too:** followers from AltUI's Followers tab get a scooter of their own when Jodi rides hers (each in its own colours) and follow her in a V formation or in line, hopping and climbing after her. One that gets stuck puffs back into her place.
 - **Horn and orders:** tap the horn and a follower honks back, sometimes with a few words. Hold it and they all puff back behind you. AltUI's quick menu has *Scooters: wait here / come on*, *Scooters: regroup* and *Scooters: V / line*.
 - **All the small stuff:** headlight, blinkers, brake light, horn, tyre marks, dust, and an engine that cracks and backfires.
 
@@ -71,7 +71,7 @@ One scooter at a time: throw another capsule and the old scooter puffs away firs
 | F | Headlight |
 | G | Horn (hold: followers puff back behind you) |
 | Z | Jodi says something happy |
-| Use key | Get on / off |
+| Use key | Get on / off (hold: opens the HyperBox when facing the bag) |
 
 The slam, horn and happy-line keys can be changed on the settings page.
 
@@ -110,9 +110,11 @@ Your settings are remembered. *Back to the defaults* resets them.
 
 ## Credits
 
-- **Zyiakk**: [AltUI](https://github.com/Zyiakk/AltUI), which lets Jodi hold the grips and gives the scooter its settings page.
+- **Zyiakk**: [AltUI](https://github.com/Zyiakk/AltUI).
 - **Katsumi**: [Blueprint Loader](https://www.nexusmods.com/thekillingantidote/mods/994).
 - **Sounds:** engine, brakes, horn and puff from [Pixabay](https://pixabay.com). **Metal textures:** [ambientCG](https://ambientcg.com).
 - **[Claude](https://claude.ai)**: for doing most of the work.
+
+**Special thanks to [Zyiakk](https://github.com/Zyiakk), for the initial inspiration, the many pieces of advice, the constant support, and the incredible tools provided; without whom nothing would have been possible.**
 
 Also on [Nexus](https://www.nexusmods.com/thekillingantidote/mods/1192) and the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3853625604).
