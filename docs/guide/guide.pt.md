@@ -4,14 +4,14 @@
 
 # Jodi's Scoot
 
-Capsule 47 · Guia de configurações · versão 1.9
+Capsule 47 · Guia de configurações · versão 2.0
 
-A Jodi joga uma cápsula minúscula, <b>BOM!!</b>, e surge uma scooter steampunk fofa. Suba paredes, derrape, dê turbo no ar, caia com tudo em cima dos zumbis, abra sua HyperBox pela bolsa e leve suas seguidoras do AltUI junto, cada uma na própria scooter.
+A Jodi joga uma cápsula minúscula, <b>BOM!!</b>, e uma scooter steampunk fofa aparece ali. Suba paredes, derrape, gire e dê mortais no ar, atire do assento, caia com tudo sobre zumbis, abra sua HyperBox pela bolsa, leve alguém na garupa e deixe suas seguidoras do AltUI pilotarem as próprias scooters.
 
 Cada configuração da página, seção por seção. Os valores padrão já vêm ajustados, então você nunca **precisa** mexer em nada: use este guia para achar o que quer mudar.
 
-- **Onde**: Abra o AltUI, vá até a aba **Mods** e depois **Jodi's Scoot**.
-- **Como está organizado**: Uma página com oito seções, todas abertas. Clique num título para recolhê-lo.
+- **Onde**: Abra o AltUI, vá até a aba **Mods** e depois em **Jodi's Scoot** (configurações) ou em **Jodi's Scoot - Looks** (Jodi's Scoot - Aparência), para cores, adesivos e nomes.
+- **Como está organizado**: A página de configurações tem onze seções. Clique numa seção para recolhê-la ou abri-la.
 - **Explore sem medo**: **Back to the defaults** (Voltar ao padrão), no fim da página, restaura todas as configurações.
 
 ### Seu primeiro passeio
@@ -94,6 +94,12 @@ A altura do pulo com Space, de 20 a 1000 cm. O pulo na parede mantém a própria
 
 *pilotagem e regras*
 
+### Air tricks (Space again in the air) (Manobras aéreas) `Ligado`
+
+Pule com Space e aperte Space de novo no ar: A ou D segurado = um giro, S segurado = um mortal para trás, W apertado no ar = um mortal para frente, nada = o salto estrela. Cada Space a mais soma mais uma volta, por sua conta e risco. Aterrissou reto = um turbo de derrapagem; torto = ela balança e perde velocidade; muito torto = POF, ela para. Nunca causa dano.
+
+![](images/trick_3.jpg)
+
 ### Drifting (Derrapagem) `Ligado`
 
 Aterrisse de um pulo ou de um quique com A ou D segurado em velocidade e ela derrapa: o bico vira para dentro e a scooter desliza aberta, com fumaça e marcas. Mantenha a curva para carregar (3 níveis) e solte para o turbo.
@@ -142,10 +148,6 @@ Depois que ela desce, a scooter volta num puf para a cápsula após esse tempo (
 
 Uma scooter em que ninguém subiu some num puf após esse tempo (5 a 300 s).
 
-![](images/bom.jpg)
-
-![](images/wall_ride.jpg)
-
 ## 5 · Camera (Câmera)
 
 *ao pilotar*
@@ -170,7 +172,33 @@ A que altura acima da scooter fica a câmera dela, de 0 a 250 cm. Mais alto = ma
 
 A rapidez com que o mouse gira a câmera da scooter (0,05 a 5). A sensibilidade do mouse do próprio jogo não chega até ela enquanto pilota, então ajuste aqui. A câmera da própria Jodi mantém a sensibilidade do jogo.
 
-## 6 · Jodi
+## 6 · Controller (Controle)
+
+*os botões são os do próprio jogo*
+
+*Analógico esquerdo anda e vira, analógico direito câmera, Y pula, A sobe / desce, clique no analógico esquerdo turbo, clique no analógico direito fica em pé, RB impacto, direcional para baixo farol, para cima buzina, para a esquerda fala alegre, LB + RB saca / guarda uma arma.*
+
+### Left stick: how far you push it to drive (Analógico esquerdo: quanto empurrar para andar) `0.2`
+
+Quanto você empurra o analógico esquerdo antes de a scooter andar, frear ou virar (0,2 a 0,9). Funciona como liga / desliga, igual às teclas.
+
+### Right stick: camera speed (Analógico direito: velocidade da câmera) `360 deg/s`
+
+A rapidez com que o analógico direito gira a câmera da scooter, de 30 a 360 graus por segundo.
+
+### Right stick: camera up / down inverted (Analógico direito: câmera para cima / baixo invertida) `Desligado por padrão`
+
+Ligue se o analógico direito mover a câmera da scooter para cima / baixo no sentido errado para você.
+
+## 7 · Weapons (Armas)
+
+*armas na scooter*
+
+### Shotgun pump + reload: back to the scooter camera meanwhile (Bombear + recarregar a escopeta: câmera da scooter enquanto isso) `Ligado`
+
+Ligado: enquanto a Jodi bombeia a escopeta depois de um tiro, e enquanto recarrega, a câmera volta para a visão da scooter e depois volta para a mira se você ainda estiver mirando. Desligado: a visão de mira continua.
+
+## 8 · Jodi
 
 *na scooter*
 
@@ -182,11 +210,7 @@ Um tranco extra para cima / baixo nos solavancos e nas aterrissagens com mola (0
 
 Suaviza esses trancos ao longo desse tempo (0 a 1 s). 0 = o mais brusco.
 
-![](images/drift_1.jpg)
-
-![](images/slam_2.jpg)
-
-## 7 · Sound & light (Som e luz)
+## 9 · Sound & light (Som e luz)
 
 *os volumes são multiplicadores (x)*
 
@@ -232,15 +256,11 @@ O quão sólidas parecem as chamas do turbo saindo dos escapamentos: 0 = invisí
 
 ![](images/night.jpg)
 
-## 8 · Followers (Seguidoras)
+## 10 · Followers (Seguidoras)
 
 *aba Followers do AltUI*
 
-*Quando a Jodi sobe na scooter, as seguidoras da aba **Followers** (Seguidoras) do AltUI jogam as próprias cápsulas e a seguem em V, pulando e escalando atrás dela. Uma que ficar presa reaparece num puf no lugar dela.*
-
-### Scooter colours (Cores das scooters) `Aleatório (seguidoras)`
-
-**Random** (Aleatório): a scooter da Jodi mantém o verde / amarelo, e a de cada seguidora ganha outro par ao acaso (vermelho / preto, azul / rosa, amarelo / verde, preto / vermelho, rosa / azul), nunca um que outra seguidora já tenha. <b>Everyone: ...</b> (Todas: ...) dá um par a todas as scooters, a da Jodi também, na próxima vez que ela sair da cápsula.
+*Quando a Jodi sobe na scooter, as seguidoras definidas como **Jodi's Scoot** na aba **Followers** (Seguidoras) do AltUI jogam as próprias cápsulas e a seguem em V, derrapando, pulando e escalando atrás dela. Uma que ficar presa reaparece num puf no lugar dela. As cores delas ficam na página Looks.*
 
 ### Leaning and breast sway (Inclinação e balanço dos seios) `Ligado`
 
@@ -258,11 +278,47 @@ A que distância atrás da Jodi elas andam, como fração do espaçamento do pr�
 
 A que distância para o lado, do mesmo jeito (0 a 3). 0 = todas numa fila atrás dela.
 
-### Followers' headlights (Faróis das seguidoras) `Desligado por padrão`
+### Followers' headlights (Faróis das seguidoras) `Ligado`
 
 Ligado: as scooters delas acendem os faróis como a da Jodi (com as configurações do farol dela). Desligado: só o farol da Jodi brilha, um pouco mais leve para o PC à noite.
 
-## 9 · Performance (Desempenho)
+### Followers take parked scooters (Seguidoras pegam scooters estacionadas) `Ligado`
+
+Em mapas com vagas de veículos: uma seguidora corre até uma scooter estacionada livre **num raio de** 25 m (5 a 60) e pilota ela. Desligado: sempre a própria cápsula.
+
+### Followers drift (Seguidoras derrapam) `Ligado`
+
+Quando um pulo que elas copiaram de você aterrissa enquanto viram em velocidade, elas deslizam na curva e ganham o turbo de derrapagem ao endireitar.
+
+### Followers do tricks on their jumps (Seguidoras fazem manobras nos pulos) `Ligado`
+
+Ligado: às vezes as seguidoras fazem uma manobra quando pulam atrás de você (um giro, um mortal ou o salto estrela). Desligado: elas só pulam.
+
+### Followers get off their scooters to fight (Seguidoras descem das scooters para lutar) `Desligado por padrão`
+
+Ligado: quando o AltUI chama uma seguidora para lutar (um inimigo a até 12 m), ela desce e luta, depois sobe de novo quando tudo se acalma. Desligado: elas continuam montadas.
+
+### Followers fight on / off key (Tecla liga / desliga luta das seguidoras) `K`
+
+Liga ou desliga a opção à esquerda enquanto a Jodi pilota; uma seguidora responde. Clique no campo e aperte uma tecla (botão direito = nenhuma tecla).
+
+## 11 · Passenger (Garupa)
+
+*uma seguidora na garupa*
+
+*Defina uma seguidora como **Jodi's Scoot - passenger** na aba Followers do AltUI: ela senta na bolsa atrás da Jodi e copia o que ela faz. **Jodi's Scoot - nearest** pega o que estiver mais perto: uma scooter estacionada, um assento livre ou a própria cápsula. As pernas dela voam para trás da Jodi só num corpo convertido para o AltUI.*
+
+### Legs trail from drift boost level (Pernas voam para trás a partir do nível de turbo) `Nível 2`
+
+Quais turbos de derrapagem fazem as pernas dela voarem para trás da Jodi: Nível 1 = todo turbo de derrapagem (e toda aterrissagem limpa de manobra), Nível 2 = níveis 2 e 3, Nível 3 = só o maior.
+
+### ... also on mid-air boosts (Shift) (... também nos turbos no ar) `Desligado por padrão`
+
+Ligado: segurar Shift para o turbo no ar também faz as pernas dela voarem para trás, enquanto o turbo durar. Shift no chão nunca faz isso.
+
+![](images/trail_1.jpg)
+
+## 12 · Performance (Desempenho)
 
 *o custo das seguidoras*
 
@@ -288,9 +344,35 @@ Com que frequência uma seguidora procura paredes e desníveis à frente (1 = to
 
 Uma scooter vazia parada no chão desliga a física até alguém subir ou ela ser movida.
 
+## ★ · A página Looks
+
+*Jodi's Scoot - Looks*
+
+*Escolha a Jodi ou uma seguidora nos chips do topo: tudo abaixo é dela. **Back to the defaults** (Voltar ao padrão) restaura o chip mostrado.*
+
+### Colours (Cores)
+
+**Scooter colour** (Cor da scooter), **Details colour** (Cor dos detalhes) e **Shell colour** (Cor da carcaça), escolhidas no painel de cores do AltUI. Para uma seguidora, **Colours**: Automatic (um par que nenhuma outra seguidora tem), Like Jodi (igual à Jodi) ou Own (próprias: as três cores).
+
+### Stickers (Adesivos)
+
+Abas **Pods** (Laterais), **Fender** (Para-lama), **Neck** (Coluna), **Head** (Frente) e **Bag** (Bolsa): um círculo e um retângulo em cada parte, 20 no total, cada um com **On** (Ligado), **Picture** (Imagem), **Size** (Tamanho), duas posições e **Turn** (Rotação). Todos começam desligados.
+
+### Suas próprias imagens
+
+**Sticker_1** a **Sticker_50** (.png ou .jpg) em Saved/SaveGames/JodisScoot/Stickers/. O mod coloca dois exemplos lá. Use PNG ou JPG de 8 bits (PNGs de 16 bits mostram cores erradas).
+
+### Espelho e nome
+
+**Right side = mirror of the left side** (Lado direito = espelho do lado esquerdo) copia os adesivos da esquerda para a direita. **Name on the bag** (Nome na bolsa) imprime um nome na parte de trás da bolsa (no máximo 16 letras).
+
+![](images/bom.jpg)
+
+![](images/wall_ride.jpg)
+
 ## ★ · Teclas ao pilotar
 
-*impacto, buzina e fala alegre podem ser trocados*
+*W A S D, Shift e Space seguem as teclas do jogo*
 
 | | |
 |---|---|
@@ -298,13 +380,16 @@ Uma scooter vazia parada no chão desliga a física até alguém subir ou ela se
 | Teclas A / D | Virar |
 | Tecla Shift | Turbo. No ar: turbo no ar, com chamas saindo dos dois escapamentos |
 | Space (barra de espaço) | Pulo. Na corrida na parede: saltar. Segurado junto a uma parede: escalá-la |
+| Space de novo no ar | Manobra: A / D segurado = giro, S segurado = mortal para trás, W = mortal para frente, nada = salto estrela |
 | Aterrissar com A ou D segurado | Derrapagem. Solte para um turbo |
 | Botão do meio do mouse, no ar | Impacto no chão |
 | Ctrl esquerdo (segurar) | Ficar em pé |
-| F | Farol |
+| F (tecla Flashlight) | Farol |
 | G | Buzina (segurar: as seguidoras reaparecem num puf atrás de você) |
 | Z | A Jodi diz algo alegre |
+| K | Seguidoras: descer para lutar / continuar montadas |
 | Tecla Use | Subir / descer (segurar, de frente para a bolsa: abre a HyperBox) |
+| Armas e itens | Como a pé: sacar, mirar, atirar, recarregar, tomar pílulas e bebidas |
 
 ## ★ · Orders and the horn (Ordens e a buzina)
 
@@ -323,12 +408,12 @@ Um toque: uma seguidora buzina de volta, às vezes com algumas palavras. Seguran
 | | |
 |---|---|
 | Suas configurações | Lembradas entre mapas e reinícios do jogo. O “+” do AltUI no topo da página salva uma combinação como um bloco de preset (presets não guardam teclas). |
-| AltUI antigo | Abaixo da 3.2.0 a cápsula ainda faz BOM, mas nenhuma scooter sai e uma mensagem pede para você atualizar o AltUI. |
+| AltUI antigo | Abaixo da 3.4.0 a cápsula ainda faz BOM, mas nenhuma scooter sai e uma mensagem pede para você atualizar o AltUI. |
 | Derrapagens e menus | Abrir um menu no meio de uma derrapagem encerra a derrapagem, sem o turbo. |
 | A cápsula | Uma cápsula largada no chão ainda parece um Marker (o item do jogo de que ela é feita). |
 | Tecla de impacto | B sempre abre o AltUI, então é uma má escolha para o impacto. |
-| Corpos | O corpo Standard pilota bem, na Jodi e nas seguidoras. Com SuperJodiCheat, Expanded Body Sliders ou outro mod que mude o corpo Standard, quem o tiver fica dura: mãos fora das manoplas, pés fora das pedaleiras. Um corpo convertido para o AltUI pilota bem. |
+| Corpos | Com SuperJodiCheat, Expanded Body Sliders ou outro mod que mude o corpo Standard, quem o usa senta toda dura (mãos fora das manoplas, pés fora das pedaleiras). Um corpo convertido para o AltUI pilota normalmente. |
 
 ---
 
-<sub>Jodi's Scoot - Capsule 47 · requer Blueprint Loader e AltUI 3.2.0 ou mais recente · sem UE4SS</sub>
+<sub>Jodi's Scoot - Capsule 47 · requer Blueprint Loader e AltUI 3.4.0 ou mais recente · sem UE4SS</sub>

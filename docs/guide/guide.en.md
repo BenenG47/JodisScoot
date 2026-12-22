@@ -4,14 +4,14 @@
 
 # Jodi's Scoot
 
-Capsule 47 · Settings guide · version 1.9
+Capsule 47 · Settings guide · version 2.0
 
-Jodi throws a tiny capsule, <b>BOM!!</b>, and a cute steampunk scooter is standing there. Ride up walls, drift, boost through the air, slam down on zombies, open your HyperBox from the bag, and take your AltUI followers along on scooters of their own.
+Jodi throws a tiny capsule, <b>BOM!!</b>, and a cute steampunk scooter is standing there. Ride up walls, drift, spin and flip through the air, shoot from the saddle, slam down on zombies, open your HyperBox from the bag, take a friend on the back, and let your AltUI followers ride scooters of their own.
 
 Every setting on the page, heading by heading. The defaults are already tuned, so you never **need** to touch anything: use this guide to find what you want to change.
 
-- **Where**: Open AltUI, go to the **Mods** tab, then **Jodi's Scoot**.
-- **How it's laid out**: One page under eight headings, all open. Click a heading to fold it.
+- **Where**: Open AltUI, go to the **Mods** tab, then **Jodi's Scoot** (settings) or **Jodi's Scoot - Looks** (colours, stickers, names).
+- **How it's laid out**: The settings page has eleven headings. Click a heading to fold or open it.
 - **Safe to explore**: **Back to the defaults**, at the bottom of the page, puts every setting back.
 
 ### Your first ride
@@ -94,6 +94,12 @@ How high Space makes her hop, from 20 to 1000 cm. The wall jump keeps its own he
 
 *riding and rules*
 
+### Air tricks (Space again in the air) `On`
+
+Hop with Space, then press Space again in the air: A or D held = a spin, S held = a back flip, W pressed in the air = a front flip, nothing = the star jump. Each further Space adds one more turn, at your own risk. Land straight = a drift boost; crooked = she wobbles and loses speed; far off = POF, she stops. Never any damage.
+
+![](images/trick_3.jpg)
+
 ### Drifting `On`
 
 Land from a hop or a bounce with A or D held at speed and she drifts: the nose turns in and the scooter slides wide, with smoke and marks. Keep the turn held to charge (3 levels), let go for the boost.
@@ -142,10 +148,6 @@ After she gets off, the scooter puffs back into its capsule after this long (1 t
 
 A scooter nobody got on puffs away after this long (5 to 300 s).
 
-![](images/bom.jpg)
-
-![](images/wall_ride.jpg)
-
 ## 5 · Camera
 
 *while riding*
@@ -170,7 +172,33 @@ How high above the scooter its camera sits, from 0 to 250 cm. Higher = more of t
 
 How fast the mouse turns the scooter's camera (0.05 to 5). The game's own mouse sensitivity doesn't reach it while riding, so set it here. Jodi's own camera keeps the game's sensitivity.
 
-## 6 · Jodi
+## 6 · Controller
+
+*the buttons are the game's own*
+
+*Left stick drive and steer, right stick camera, Y hop, A get on / off, left stick click boost, right stick click stand up, RB slam, D-pad down headlight, up horn, left happy line, LB + RB draw / put away a gun.*
+
+### Left stick: how far you push it to drive `0.2`
+
+How far you push the left stick before the scooter drives, brakes or steers (0.2 to 0.9). It is on / off, like the keys.
+
+### Right stick: camera speed `360 deg/s`
+
+How fast the right stick turns the scooter's camera, from 30 to 360 degrees a second.
+
+### Right stick: camera up / down inverted `Off by default`
+
+On if the right stick moves the scooter's camera up / down the wrong way for you.
+
+## 7 · Weapons
+
+*guns on the scooter*
+
+### Shotgun pump + reload: back to the scooter camera meanwhile `On`
+
+On: while Jodi pumps the shotgun after a shot, and while she reloads, the camera goes back to the scooter's view, then back to her aim if you still aim. Off: the aim view stays.
+
+## 8 · Jodi
 
 *on the scooter*
 
@@ -182,11 +210,7 @@ An extra up / down kick from the bumps and the springy landings (0 to 100, 0 = o
 
 Softens those kicks over this time (0 to 1 s). 0 = the sharpest.
 
-![](images/drift_1.jpg)
-
-![](images/slam_2.jpg)
-
-## 7 · Sound & light
+## 9 · Sound & light
 
 *volumes are multipliers (x)*
 
@@ -232,15 +256,11 @@ How solid the boost flames out of the exhausts look: 0 = invisible, 1 = solid.
 
 ![](images/night.jpg)
 
-## 8 · Followers
+## 10 · Followers
 
 *AltUI's Followers tab*
 
-*When Jodi gets on her scooter, her followers from AltUI's **Followers** tab throw capsules of their own and follow her in a V, hopping and climbing after her. One that gets stuck puffs back into her place.*
-
-### Scooter colours `Random (followers)`
-
-**Random**: Jodi's scooter keeps its green / yellow, and each follower's gets another pair at random (red / black, blue / pink, yellow / green, black / red, pink / blue), never one another follower already has. <b>Everyone: ...</b> gives one pair to every scooter, Jodi's too, the next time it comes out of its capsule.
+*When Jodi gets on her scooter, her followers set to **Jodi's Scoot** in AltUI's **Followers** tab throw capsules of their own and follow her in a V, drifting, hopping and climbing after her. One that gets stuck puffs back into her place. Their colours are on the Looks page.*
 
 ### Leaning and breast sway `On`
 
@@ -258,11 +278,47 @@ How far behind Jodi they ride, as a share of AltUI's own spacing (0.3 to 3): 1 =
 
 How far to the side, the same way (0 to 3). 0 = all in one line behind her.
 
-### Followers' headlights `Off by default`
+### Followers' headlights `On`
 
 On: their scooters light their headlights like Jodi's (her lamp settings). Off: only Jodi's lamp shines, a little lighter at night.
 
-## 9 · Performance
+### Followers take parked scooters `On`
+
+On maps with vehicle spots: a follower runs to a free parked scooter **within** 25 m (5 to 60) and rides it. Off: always her own capsule.
+
+### Followers drift `On`
+
+When a jump they copied from you lands while they turn at speed, they slide round and get the drift boost when they straighten out.
+
+### Followers do tricks on their jumps `On`
+
+On: followers sometimes do a trick when they jump after you (a spin, a flip or the star jump). Off: they only jump.
+
+### Followers get off their scooters to fight `Off by default`
+
+On: when AltUI calls a follower to fight (an enemy within 12 m), she gets off and fights, then gets back on once it is calm. Off: they stay on.
+
+### Followers fight on / off key `K`
+
+Turns the setting on the left on or off while Jodi rides; a follower answers. Click the field, then press a key (right click = no key).
+
+## 11 · Passenger
+
+*a follower on the back*
+
+*Set a follower to **Jodi's Scoot - passenger** in AltUI's Followers tab: she sits on the bag behind Jodi and copies her. **Jodi's Scoot - nearest** takes whatever is closest: a parked scooter, a free seat or her own capsule. Her legs trail behind Jodi only on a body converted for AltUI.*
+
+### Legs trail from drift boost level `Level 2`
+
+Which drift boosts make her trail behind Jodi: Level 1 = every drift boost (and every clean trick landing), Level 2 = levels 2 and 3, Level 3 = only the biggest.
+
+### ... also on mid-air boosts (Shift) `Off by default`
+
+On: holding Shift to boost in the air also makes her trail, as long as the boost lasts. Shift on the ground never does.
+
+![](images/trail_1.jpg)
+
+## 12 · Performance
 
 *the followers' cost*
 
@@ -288,9 +344,35 @@ How often a follower looks for walls and drops ahead of her (1 = every frame, up
 
 An empty scooter standing still on the ground stops its physics until someone gets on or it is moved.
 
+## ★ · The Looks page
+
+*Jodi's Scoot - Looks*
+
+*Pick Jodi or a follower with the chips at the top: everything below is hers. **Back to the defaults** resets the chip shown.*
+
+### Colours
+
+**Scooter colour**, **Details colour** and **Shell colour**, picked with AltUI's colour panel. For a follower, **Colours**: Automatic (a pair no other follower has), Like Jodi, or Own (the three colours).
+
+### Stickers
+
+Tabs **Pods**, **Fender**, **Neck**, **Head** and **Bag**: a circle and a rectangle on each part, 20 in all, each with **On**, **Picture**, **Size**, two positions and **Turn**. All start switched off.
+
+### Your own pictures
+
+**Sticker_1** to **Sticker_50** (.png or .jpg) in Saved/SaveGames/JodisScoot/Stickers/. The mod puts two examples there. Use 8-bit PNG or JPG (16-bit PNGs show wrong colours).
+
+### Mirror and name
+
+**Right side = mirror of the left side** copies the left stickers onto the right. **Name on the bag** prints a name on the back of the bag (16 letters at most).
+
+![](images/bom.jpg)
+
+![](images/wall_ride.jpg)
+
 ## ★ · Keys while riding
 
-*slam, horn and happy line can be changed*
+*W A S D, Shift, Space follow the game's keys*
 
 | | |
 |---|---|
@@ -298,13 +380,16 @@ An empty scooter standing still on the ground stops its physics until someone ge
 | A / D | Steer |
 | Shift | Boost. In the air: air boost, with flames out of both exhausts |
 | Space | Hop. On a wall ride: jump off. Held at a wall: climb it |
+| Space again in the air | Trick: A / D held = spin, S held = back flip, W = front flip, nothing = star jump |
 | Land with A or D held | Drift. Let go for a boost |
 | Middle mouse, in the air | Slam down |
 | Left Ctrl (hold) | Stand up |
-| F | Headlight |
+| F (Flashlight key) | Headlight |
 | G | Horn (hold: followers puff back behind you) |
 | Z | Jodi says something happy |
+| K | Followers: get off to fight / stay on |
 | Use key | Get on / off (hold, facing the bag: opens the HyperBox) |
+| Weapons and items | As on foot: draw, aim, shoot, reload, take pills and drinks |
 
 ## ★ · Orders and the horn
 
@@ -323,12 +408,12 @@ A tap: one follower honks back, sometimes with a few words. Held: every riding f
 | | |
 |---|---|
 | Your settings | Remembered between maps and game restarts. AltUI's "+" at the top of the page saves a combination as a preset tile (presets don't keep keys). |
-| Older AltUI | Below 3.2.0 the capsule still goes BOM, but no scooter comes out and a message asks you to update AltUI. |
+| Older AltUI | Below 3.4.0 the capsule still goes BOM, but no scooter comes out and a message asks you to update AltUI. |
 | Drifts and menus | Opening a menu in the middle of a drift ends the drift, without the boost. |
 | The capsule | A capsule lying on the floor still looks like a Marker (the game item it's made from). |
 | Slam key | B always opens AltUI, so it's a bad pick for the slam. |
-| Bodies | The Standard body rides fine, on Jodi and on the followers. With SuperJodiCheat, Expanded Body Sliders or another mod that changes the Standard body, whoever has it sits stiff: hands off the grips, feet off the pegs. A body converted for AltUI rides fine. |
+| Bodies | With SuperJodiCheat, Expanded Body Sliders or another mod that changes the Standard body, whoever has it sits stiff (hands off the grips, feet off the pegs). A body converted for AltUI rides fine. |
 
 ---
 
-<sub>Jodi's Scoot - Capsule 47 · requires Blueprint Loader and AltUI 3.2.0 or newer · no UE4SS</sub>
+<sub>Jodi's Scoot - Capsule 47 · requires Blueprint Loader and AltUI 3.4.0 or newer · no UE4SS</sub>

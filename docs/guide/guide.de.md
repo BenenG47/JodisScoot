@@ -4,14 +4,14 @@
 
 # Jodi's Scoot
 
-Capsule 47 · Einstellungs-Guide · Version 1.9
+Capsule 47 · Einstellungs-Guide · Version 2.0
 
-Jodi wirft eine winzige Kapsel, <b>BOM!!</b>, und da steht ein niedlicher Steampunk-Roller. Fahr Wände hoch, drifte, booste durch die Luft, stampf auf Zombies herab, öffne deine HyperBox aus der Tasche und nimm deine AltUI-Begleiter auf eigenen Rollern mit.
+Jodi wirft eine winzige Kapsel, <b>BOM!!</b>, und schon steht ein süßer Steampunk-Roller da. Fahr Wände hoch, drifte, dreh dich und schlag Saltos in der Luft, schieß vom Sattel aus, stampf auf Zombies herab, öffne deine HyperBox aus der Tasche, nimm eine Freundin hinten mit und lass deine AltUI-Begleiter eigene Roller fahren.
 
 Jede Einstellung der Seite, Abschnitt für Abschnitt. Die Standardwerte sind schon abgestimmt, du **musst** also nie etwas anfassen: Nutze diesen Guide, um zu finden, was du ändern willst.
 
-- **Wo**: Öffne AltUI, geh zum Tab **Mods**, dann zu **Jodi's Scoot**.
-- **Aufbau**: Eine Seite mit acht Abschnitten, alle offen. Klick auf eine Überschrift, um sie einzuklappen.
+- **Wo**: Öffne AltUI, geh zum Tab **Mods**, dann **Jodi's Scoot** (Einstellungen) oder **Jodi's Scoot - Looks** (Jodi's Scoot - Aussehen: Farben, Sticker, Namen).
+- **Aufbau**: Die Einstellungsseite hat elf Abschnitte. Klick auf einen Abschnitt, um ihn ein- oder auszuklappen.
 - **Gefahrlos ausprobieren**: **Back to the defaults** (Zurück zu den Standardwerten) unten auf der Seite setzt alle Einstellungen zurück.
 
 ### Deine erste Fahrt
@@ -94,6 +94,12 @@ Wie hoch sie mit Space hüpft, von 20 bis 1000 cm. Der Wandsprung behält seine 
 
 *Fahren und Regeln*
 
+### Air tricks (Space again in the air) (Lufttricks, nochmal Space in der Luft) `An`
+
+Hüpf mit Space und drück in der Luft nochmal Space: A oder D gehalten = eine Drehung, S gehalten = ein Rückwärtssalto, W in der Luft gedrückt = ein Vorwärtssalto, nichts = der Sternsprung. Jedes weitere Space bringt eine Umdrehung mehr, auf eigene Gefahr. Gerade landen = ein Drift-Boost; schief = sie wackelt und verliert Tempo; weit daneben = POF, sie stoppt. Nie Schaden.
+
+![](images/trick_3.jpg)
+
 ### Drifting (Driften) `An`
 
 Lande nach einem Hüpfer oder Abprallen mit gehaltenem A oder D bei Tempo, und sie driftet: Die Nase dreht ein, der Roller rutscht weit, mit Rauch und Spuren. Halt die Kurve, um aufzuladen (3 Stufen), lass los für den Boost.
@@ -142,10 +148,6 @@ Nach dem Absteigen verpufft der Roller nach dieser Zeit zurück in seine Kapsel 
 
 Ein Roller, auf den niemand gestiegen ist, verpufft nach dieser Zeit (5 bis 300 s).
 
-![](images/bom.jpg)
-
-![](images/wall_ride.jpg)
-
 ## 5 · Camera (Kamera)
 
 *beim Fahren*
@@ -170,7 +172,33 @@ Wie hoch über dem Roller seine Kamera sitzt, von 0 bis 250 cm. Höher = mehr St
 
 Wie schnell die Maus die Roller-Kamera dreht (0,05 bis 5). Die Mausempfindlichkeit des Spiels wirkt beim Fahren nicht darauf, also stell sie hier ein. Jodis eigene Kamera behält die Empfindlichkeit des Spiels.
 
-## 6 · Jodi
+## 6 · Controller
+
+*Tastenbelegung wie im Spiel*
+
+*Linker Stick fahren und lenken, rechter Stick Kamera, Y hüpfen, A auf- / absteigen, Klick linker Stick Boost, Klick rechter Stick aufstehen, RB stampfen, Steuerkreuz unten Scheinwerfer, oben Hupe, links Gute-Laune-Spruch, LB + RB Waffe ziehen / wegstecken.*
+
+### Left stick: how far you push it to drive (Linker Stick: Auslenkung zum Fahren) `0.2`
+
+Wie weit du den linken Stick drücken musst, bevor der Roller fährt, bremst oder lenkt (0,2 bis 0,9). Es ist an / aus, wie bei den Tasten.
+
+### Right stick: camera speed (Rechter Stick: Kameratempo) `360 deg/s`
+
+Wie schnell der rechte Stick die Roller-Kamera dreht, von 30 bis 360 Grad pro Sekunde.
+
+### Right stick: camera up / down inverted (Rechter Stick: Kamera hoch / runter invertiert) `Standardmäßig aus`
+
+An, wenn der rechte Stick die Roller-Kamera für dich falsch herum hoch / runter bewegt.
+
+## 7 · Weapons (Waffen)
+
+*Waffen auf dem Roller*
+
+### Shotgun pump + reload: back to the scooter camera meanwhile (Schrotflinte pumpen + nachladen: solange zur Roller-Kamera) `An`
+
+An: Während Jodi die Schrotflinte nach einem Schuss pumpt und während sie nachlädt, geht die Kamera zur Ansicht des Rollers und danach zurück zu ihrem Zielen, wenn du noch zielst. Aus: Die Zielansicht bleibt.
+
+## 8 · Jodi
 
 *auf dem Roller*
 
@@ -182,11 +210,7 @@ Ein zusätzlicher Ruck hoch / runter durch Stöße und federnde Landungen (0 bis
 
 Glättet diese Rucke über diese Zeit (0 bis 1 s). 0 = am schärfsten.
 
-![](images/drift_1.jpg)
-
-![](images/slam_2.jpg)
-
-## 7 · Sound & light (Ton und Licht)
+## 9 · Sound & light (Ton und Licht)
 
 *Lautstärken sind Multiplikatoren (x)*
 
@@ -232,15 +256,11 @@ Wie dicht die Boost-Flammen aus den Auspuffen aussehen: 0 = unsichtbar, 1 = voll
 
 ![](images/night.jpg)
 
-## 8 · Followers (Begleiter)
+## 10 · Followers (Begleiter)
 
 *AltUIs Tab Followers*
 
-*Steigt Jodi auf ihren Roller, werfen ihre Begleiter aus AltUIs Tab **Followers** (Begleiter) eigene Kapseln und folgen ihr im V, hüpfend und kletternd. Bleibt eine stecken, verpufft sie und taucht auf ihrem Platz wieder auf.*
-
-### Scooter colours (Rollerfarben) `Zufällig (Begleiter)`
-
-**Random** (Zufällig): Jodis Roller behält Grün / Gelb, und der jeder Begleiterin bekommt zufällig ein anderes Paar (Rot / Schwarz, Blau / Pink, Gelb / Grün, Schwarz / Rot, Pink / Blau), nie eines, das eine andere Begleiterin schon hat. <b>Everyone: ...</b> (Alle: ...) gibt jedem Roller ein Paar, auch Jodis, sobald er das nächste Mal aus seiner Kapsel kommt.
+*Steigt Jodi auf ihren Roller, werfen ihre Begleiter, die in AltUIs Tab **Followers** (Begleiter) auf **Jodi's Scoot** stehen, eigene Kapseln und folgen ihr im V, driftend, hüpfend und kletternd. Bleibt eine hängen, verpufft sie und taucht auf ihrem Platz wieder auf. Ihre Farben stehen auf der Looks-Seite.*
 
 ### Leaning and breast sway (Neigung und Brustschwingen) `An`
 
@@ -258,11 +278,47 @@ Wie weit hinter Jodi sie fahren, als Anteil von AltUIs eigenem Abstand (0,3 bis 
 
 Wie weit zur Seite, auf die gleiche Art (0 bis 3). 0 = alle in einer Reihe hinter ihr.
 
-### Followers' headlights (Scheinwerfer der Begleiter) `Standardmäßig aus`
+### Followers' headlights (Scheinwerfer der Begleiter) `An`
 
 An: Ihre Roller schalten die Scheinwerfer ein wie Jodis (mit ihren Lampeneinstellungen). Aus: Nur Jodis Lampe leuchtet; nachts etwas leichter für den PC.
 
-## 9 · Performance (Leistung)
+### Followers take parked scooters (Begleiter nehmen geparkte Roller) `An`
+
+Auf Karten mit Fahrzeugplätzen: Eine Begleiterin läuft zu einem freien geparkten Roller **innerhalb** von 25 m (5 bis 60) und fährt ihn. Aus: immer ihre eigene Kapsel.
+
+### Followers drift (Begleiter driften) `An`
+
+Landet ein Sprung, den sie dir nachgemacht haben, während sie mit Tempo lenken, rutschen sie herum und bekommen den Drift-Boost, sobald sie geradeaus fahren.
+
+### Followers do tricks on their jumps (Begleiter machen Tricks bei Sprüngen) `An`
+
+An: Begleiter machen manchmal einen Trick, wenn sie dir nachspringen (eine Drehung, einen Salto oder den Sternsprung). Aus: Sie springen nur.
+
+### Followers get off their scooters to fight (Begleiter steigen zum Kämpfen ab) `Standardmäßig aus`
+
+An: Ruft AltUI eine Begleiterin zum Kampf (ein Gegner innerhalb von 12 m), steigt sie ab und kämpft und steigt wieder auf, sobald es ruhig ist. Aus: Sie bleiben sitzen.
+
+### Followers fight on / off key (Taste: Begleiter kämpfen an / aus) `K`
+
+Schaltet die Einstellung links an oder aus, während Jodi fährt; eine Begleiterin antwortet. Klick auf das Feld und drück dann eine Taste (Rechtsklick = keine Taste).
+
+## 11 · Passenger (Mitfahrer)
+
+*eine Begleiterin hinten drauf*
+
+*Stell eine Begleiterin in AltUIs Tab Followers auf **Jodi's Scoot - passenger**: Sie sitzt auf der Tasche hinter Jodi und macht ihr alles nach. **Jodi's Scoot - nearest** nimmt, was am nächsten ist: einen geparkten Roller, einen freien Sitz oder ihre eigene Kapsel. Ihre Beine wehen nur bei einem für AltUI konvertierten Körper hinter Jodi her.*
+
+### Legs trail from drift boost level (Beine wehen ab Drift-Boost-Stufe) `Stufe 2`
+
+Welche Drift-Boosts sie hinter Jodi herwehen lassen: Stufe 1 = jeder Drift-Boost (und jede saubere Trick-Landung), Stufe 2 = Stufen 2 und 3, Stufe 3 = nur die größten.
+
+### ... also on mid-air boosts (Shift) (... auch bei Luft-Boosts mit Shift) `Standardmäßig aus`
+
+An: Hältst du Shift zum Boosten in der Luft, weht sie ebenfalls hinterher, solange der Boost dauert. Shift am Boden nie.
+
+![](images/trail_1.jpg)
+
+## 12 · Performance (Leistung)
 
 *was die Begleiter kosten*
 
@@ -288,9 +344,35 @@ Wie oft eine Begleiterin vor sich nach Wänden und Abgründen sucht (1 = jeden F
 
 Ein leerer Roller, der still am Boden steht, stoppt seine Physik, bis jemand aufsteigt oder er bewegt wird.
 
+## ★ · Die Looks-Seite
+
+*Jodi's Scoot - Looks*
+
+*Wähl Jodi oder eine Begleiterin mit den Chips oben: Alles darunter gilt für sie. **Back to the defaults** (Zurück zu den Standardwerten) setzt den gezeigten Chip zurück.*
+
+### Colours (Farben)
+
+**Scooter colour** (Rollerfarbe), **Details colour** (Detailfarbe) und **Shell colour** (Gehäusefarbe), gewählt mit AltUIs Farbpanel. Für eine Begleiterin **Colours**: Automatic (ein Paar, das keine andere Begleiterin hat), Like Jodi (wie Jodi) oder Own (eigene: die drei Farben).
+
+### Stickers (Sticker)
+
+Tabs **Pods** (Gondeln), **Fender** (Schutzblech), **Neck** (Lenksäule), **Head** (Kopf) und **Bag** (Tasche): ein Kreis und ein Rechteck auf jedem Teil, 20 insgesamt, jeweils mit **On** (An), **Picture** (Bild), **Size** (Größe), zwei Positionen und **Turn** (Drehung). Alle sind anfangs aus.
+
+### Eigene Bilder
+
+**Sticker_1** bis **Sticker_50** (.png oder .jpg) in Saved/SaveGames/JodisScoot/Stickers/. Der Mod legt dort zwei Beispiele ab. Nimm 8-Bit-PNG oder JPG (16-Bit-PNGs zeigen falsche Farben).
+
+### Spiegeln und Name
+
+**Right side = mirror of the left side** (Rechte Seite = Spiegel der linken) kopiert die linken Sticker auf die rechte Seite. **Name on the bag** (Name auf der Tasche) druckt einen Namen hinten auf die Tasche (höchstens 16 Buchstaben).
+
+![](images/bom.jpg)
+
+![](images/wall_ride.jpg)
+
 ## ★ · Tasten beim Fahren
 
-*Stampfen, Hupe und Gute-Laune-Spruch sind änderbar*
+*W A S D, Shift, Space folgen der Tastenbelegung des Spiels*
 
 | | |
 |---|---|
@@ -298,13 +380,16 @@ Ein leerer Roller, der still am Boden steht, stoppt seine Physik, bis jemand auf
 | A / D | Lenken |
 | Shift (Umschalttaste) | Boost. In der Luft: Luft-Boost, mit Flammen aus beiden Auspuffen |
 | Space (Leertaste) | Hüpfen. Bei der Wandfahrt: abspringen. An einer Wand gehalten: hochklettern |
+| Space nochmal in der Luft | Trick: A / D gehalten = Drehung, S gehalten = Rückwärtssalto, W = Vorwärtssalto, nichts = Sternsprung |
 | Mit gehaltenem A oder D landen | Driften. Loslassen für einen Boost |
 | Mittlere Maustaste, in der Luft | Herabstampfen |
 | Left Ctrl (halten) | Aufstehen |
-| F | Scheinwerfer |
+| F (Taschenlampen-Taste) | Scheinwerfer |
 | G | Hupe (halten: Begleiter verpuffen und tauchen hinter dir auf) |
 | Z | Jodi sagt etwas Fröhliches |
+| K | Begleiter: zum Kämpfen absteigen / sitzen bleiben |
 | Use-Taste | Auf- / absteigen (halten, zur Tasche gewandt: öffnet die HyperBox) |
+| Waffen und Gegenstände | Wie zu Fuß: ziehen, zielen, schießen, nachladen, Pillen und Getränke nehmen |
 
 ## ★ · Orders and the horn (Befehle und die Hupe)
 
@@ -323,12 +408,12 @@ Kurz drücken: Eine Begleiterin hupt zurück, manchmal mit ein paar Worten. Geha
 | | |
 |---|---|
 | Deine Einstellungen | Bleiben über Kartenwechsel und Neustarts erhalten. AltUIs „+“ oben auf der Seite speichert eine Kombination als Preset-Kachel (Presets speichern keine Tasten). |
-| Älteres AltUI | Unter 3.2.0 macht die Kapsel zwar BOM, aber kein Roller kommt heraus, und eine Meldung bittet dich, AltUI zu aktualisieren. |
+| Älteres AltUI | Unter 3.4.0 macht die Kapsel noch BOM, aber es kommt kein Roller heraus, und eine Meldung bittet dich, AltUI zu aktualisieren. |
 | Drifts und Menüs | Öffnest du mitten im Drift ein Menü, endet der Drift ohne Boost. |
 | Die Kapsel | Eine Kapsel auf dem Boden sieht immer noch wie ein Marker aus (der Spielgegenstand, aus dem sie gemacht ist). |
 | Stampf-Taste | B öffnet immer AltUI, also eine schlechte Wahl fürs Stampfen. |
-| Körper | Der Standard-Körper fährt problemlos, bei Jodi und bei den Begleitern. Mit SuperJodiCheat, Expanded Body Sliders oder einem anderen Mod, der den Standard-Körper ändert, sitzt die betroffene Figur steif: Hände weg vom Lenker, Füße weg von den Rasten. Ein für AltUI konvertierter Körper fährt problemlos. |
+| Körper | Mit SuperJodiCheat, Expanded Body Sliders oder einem anderen Mod, der den Standard-Körper ändert, sitzt jede Figur mit diesem Körper steif (Hände weg von den Griffen, Füße weg von den Rasten). Ein für AltUI konvertierter Körper fährt problemlos. |
 
 ---
 
-<sub>Jodi's Scoot - Capsule 47 · benötigt Blueprint Loader und AltUI 3.2.0 oder neuer · kein UE4SS</sub>
+<sub>Jodi's Scoot - Capsule 47 · benötigt Blueprint Loader und AltUI 3.4.0 oder neuer · kein UE4SS</sub>

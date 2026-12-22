@@ -7,3 +7,7 @@ RELEASE_NOTES_*.md
 images/originals/
 # Ben's full-size screenshots (Steam page pictures are made from them); the README uses the small copies in images/readme/
 images/*.png
+
+# Nexus sticky text and local backups stay out
+STICKY_NOTE.txt
+*_before_*.md

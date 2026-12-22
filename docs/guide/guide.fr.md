@@ -4,14 +4,14 @@
 
 # Jodi's Scoot
 
-Capsule 47 · Guide des réglages · version 1.9
+Capsule 47 · Guide des réglages · version 2.0
 
-Jodi lance une minuscule capsule, <b>BOM!!</b>, et un adorable scooter steampunk se dresse là. Montez sur les murs, driftez, boostez dans les airs, écrasez-vous sur les zombies, ouvrez votre HyperBox depuis le sac, et emmenez vos compagnons d'AltUI sur leurs propres scooters.
+Jodi lance une minuscule capsule, <b>BOM!!</b>, et un adorable scooter steampunk se dresse là. Montez sur les murs, driftez, vrillez et faites des saltos dans les airs, tirez depuis la selle, écrasez-vous sur les zombies, ouvrez votre HyperBox depuis le sac, emmenez une amie à l'arrière, et laissez vos compagnons d'AltUI rouler sur leurs propres scooters.
 
 Chaque réglage de la page, rubrique par rubrique. Les valeurs par défaut sont déjà réglées, vous n'avez donc jamais **besoin** de toucher à quoi que ce soit : servez-vous de ce guide pour trouver ce que vous voulez changer.
 
-- **Où**: Ouvrez AltUI, allez dans l'onglet **Mods**, puis **Jodi's Scoot**.
-- **Organisation**: Une seule page en huit rubriques, toutes ouvertes. Cliquez sur une rubrique pour la replier.
+- **Où**: Ouvrez AltUI, allez dans l'onglet **Mods**, puis **Jodi's Scoot** (réglages) ou **Jodi's Scoot - Looks** (Jodi's Scoot - Apparence : couleurs, autocollants, noms).
+- **Organisation**: La page des réglages compte onze rubriques. Cliquez sur une rubrique pour la replier ou l'ouvrir.
 - **Explorez sans risque**: **Back to the defaults** (Retour aux valeurs par défaut), en bas de la page, remet tous les réglages d'origine.
 
 ### Votre première balade
@@ -94,6 +94,12 @@ La hauteur du saut avec Space, de 20 à 1000 cm. Le saut depuis un mur garde sa 
 
 *conduite et règles*
 
+### Air tricks (Space again in the air) (Figures aériennes) `Activé`
+
+Sautez avec Space, puis appuyez à nouveau sur Space en l'air : A ou D maintenu = une vrille, S maintenu = un salto arrière, W appuyé en l'air = un salto avant, rien = le saut en étoile. Chaque Space supplémentaire ajoute un tour de plus, à vos risques et périls. Atterrissage droit = un boost de drift ; de travers = elle vacille et perd de la vitesse ; très de travers = POF, elle s'arrête. Jamais aucun dégât.
+
+![](images/trick_3.jpg)
+
 ### Drifting (Dérapage) `Activé`
 
 Atterrissez après un saut ou un rebond avec A ou D maintenu en vitesse et elle drifte : l'avant rentre dans le virage et le scooter glisse large, avec fumée et traces. Gardez le virage maintenu pour charger (3 niveaux), relâchez pour le boost.
@@ -142,10 +148,6 @@ Une fois qu'elle est descendue, le scooter retourne dans sa capsule dans un nuag
 
 Un scooter sur lequel personne n'est monté disparaît au bout de ce délai (5 à 300 s).
 
-![](images/bom.jpg)
-
-![](images/wall_ride.jpg)
-
 ## 5 · Camera (Caméra)
 
 *en roulant*
@@ -170,7 +172,33 @@ La hauteur de la caméra au-dessus du scooter, de 0 à 250 cm. Plus haut = davan
 
 La vitesse à laquelle la souris tourne la caméra du scooter (0,05 à 5). La sensibilité de la souris du jeu ne l'atteint pas en roulant, réglez-la donc ici. La caméra de Jodi garde la sensibilité du jeu.
 
-## 6 · Jodi
+## 6 · Controller (Manette)
+
+*les boutons sont ceux du jeu*
+
+*Stick gauche : rouler et diriger, stick droit : caméra, Y : sauter, A : monter / descendre, clic du stick gauche : boost, clic du stick droit : se lever, RB : écrasement, croix bas : phare, haut : klaxon, gauche : réplique joyeuse, LB + RB : sortir / ranger une arme.*
+
+### Left stick: how far you push it to drive (Stick gauche : jusqu'où le pousser pour rouler) `0.2`
+
+Jusqu'où pousser le stick gauche avant que le scooter avance, freine ou tourne (0,2 à 0,9). C'est tout ou rien, comme les touches.
+
+### Right stick: camera speed (Stick droit : vitesse de la caméra) `360 deg/s`
+
+La vitesse à laquelle le stick droit tourne la caméra du scooter, de 30 à 360 degrés par seconde.
+
+### Right stick: camera up / down inverted (Stick droit : caméra haut / bas inversée) `Désactivé par défaut`
+
+Activez-le si le stick droit déplace la caméra du scooter vers le haut / le bas dans le mauvais sens pour vous.
+
+## 7 · Weapons (Armes)
+
+*armes à feu sur le scooter*
+
+### Shotgun pump + reload: back to the scooter camera meanwhile (Réarmement + rechargement du fusil à pompe : caméra du scooter pendant ce temps) `Activé`
+
+Activé : pendant que Jodi réarme le fusil à pompe après un tir, et pendant qu'elle recharge, la caméra repasse à la vue du scooter, puis revient à sa visée si vous visez encore. Désactivé : la vue de visée reste.
+
+## 8 · Jodi
 
 *sur le scooter*
 
@@ -182,11 +210,7 @@ Un à-coup supplémentaire vers le haut / le bas dû aux bosses et aux atterriss
 
 Adoucit ces à-coups sur cette durée (0 à 1 s). 0 = les plus secs.
 
-![](images/drift_1.jpg)
-
-![](images/slam_2.jpg)
-
-## 7 · Sound & light (Son et lumière)
+## 9 · Sound & light (Son et lumière)
 
 *les volumes sont des multiplicateurs (x)*
 
@@ -232,15 +256,11 @@ L'opacité des flammes de boost qui sortent des pots d'échappement : 0 = invisi
 
 ![](images/night.jpg)
 
-## 8 · Followers (Compagnons)
+## 10 · Followers (Compagnons)
 
 *onglet Followers d'AltUI*
 
-*Quand Jodi monte sur son scooter, ses compagnons de l'onglet **Followers** (Compagnons) d'AltUI lancent leurs propres capsules et la suivent en V, en sautant et en grimpant derrière elle. Celle qui reste coincée réapparaît à sa place dans un nuage.*
-
-### Scooter colours (Couleurs des scooters) `Aléatoire (compagnons)`
-
-**Random** (Aléatoire) : le scooter de Jodi garde son vert / jaune, et celui de chaque compagnon reçoit une autre paire au hasard (rouge / noir, bleu / rose, jaune / vert, noir / rouge, rose / bleu), jamais une qu'un autre compagnon a déjà. <b>Everyone: ...</b> (Tous : ...) donne une même paire à tous les scooters, celui de Jodi compris, la prochaine fois qu'il sort de sa capsule.
+*Quand Jodi monte sur son scooter, ses compagnons réglés sur **Jodi's Scoot** dans l'onglet **Followers** (Compagnons) d'AltUI lancent leurs propres capsules et la suivent en V, en driftant, en sautant et en grimpant derrière elle. Celle qui reste coincée réapparaît à sa place dans un nuage. Leurs couleurs sont sur la page Looks.*
 
 ### Leaning and breast sway (Inclinaison et balancement des seins) `Activé`
 
@@ -258,11 +278,47 @@ Comme le lissage de Jodi, pour les compagnons (0 à 1 s). Nécessite **Leaning a
 
 L'écart sur le côté, de la même façon (0 à 3). 0 = tous en file derrière elle.
 
-### Followers' headlights (Phares des compagnons) `Désactivé par défaut`
+### Followers' headlights (Phares des compagnons) `Activé`
 
 Activé : leurs scooters allument leurs phares comme celui de Jodi (avec ses réglages de phare). Désactivé : seul le phare de Jodi éclaire, un peu moins de travail pour le PC la nuit.
 
-## 9 · Performance (Performances)
+### Followers take parked scooters (Les compagnons prennent les scooters garés) `Activé`
+
+Sur les cartes avec des emplacements de véhicules : une compagne court vers un scooter garé libre **dans un rayon de** 25 m (5 à 60) et monte dessus. Désactivé : toujours sa propre capsule.
+
+### Followers drift (Les compagnons driftent) `Activé`
+
+Quand un saut qu'ils ont copié sur vous atterrit pendant qu'ils tournent en vitesse, ils glissent en dérapage et obtiennent le boost de drift en se redressant.
+
+### Followers do tricks on their jumps (Les compagnons font des figures en sautant) `Activé`
+
+Activé : les compagnons font parfois une figure quand ils sautent après vous (une vrille, un salto ou le saut en étoile). Désactivé : ils sautent, c'est tout.
+
+### Followers get off their scooters to fight (Les compagnons descendent de leur scooter pour se battre) `Désactivé par défaut`
+
+Activé : quand AltUI appelle une compagne au combat (un ennemi à moins de 12 m), elle descend et se bat, puis remonte une fois le calme revenu. Désactivé : ils restent en selle.
+
+### Followers fight on / off key (Touche combat des compagnons activé / désactivé) `K`
+
+Active ou désactive le réglage de gauche pendant que Jodi roule ; une compagne répond. Cliquez sur le champ, puis appuyez sur une touche (clic droit = aucune touche).
+
+## 11 · Passenger (Passagère)
+
+*une compagne à l'arrière*
+
+*Réglez une compagne sur **Jodi's Scoot - passenger** dans l'onglet Followers d'AltUI : elle s'assoit sur le sac derrière Jodi et l'imite. **Jodi's Scoot - nearest** prend ce qui est le plus proche : un scooter garé, une place libre ou sa propre capsule. Ses jambes flottent derrière Jodi uniquement sur un corps converti pour AltUI.*
+
+### Legs trail from drift boost level (Jambes au vent dès le niveau de boost de drift) `Niveau 2`
+
+Quels boosts de drift font flotter ses jambes derrière Jodi : Niveau 1 = chaque boost de drift (et chaque atterrissage de figure réussi), Niveau 2 = niveaux 2 et 3, Niveau 3 = seulement le plus gros.
+
+### ... also on mid-air boosts (Shift) (... aussi sur les boosts en l'air) `Désactivé par défaut`
+
+Activé : maintenir Shift pour booster en l'air fait aussi flotter ses jambes, tant que dure le boost. Shift au sol, jamais.
+
+![](images/trail_1.jpg)
+
+## 12 · Performance (Performances)
 
 *le coût des compagnons*
 
@@ -288,9 +344,35 @@ La fréquence à laquelle une compagne cherche les murs et les vides devant elle
 
 Un scooter vide immobile au sol arrête sa physique jusqu'à ce que quelqu'un monte dessus ou qu'il soit déplacé.
 
+## ★ · La page Looks
+
+*Jodi's Scoot - Looks*
+
+*Choisissez Jodi ou une compagne avec les pastilles en haut : tout ce qui est en dessous la concerne. **Back to the defaults** (Retour aux valeurs par défaut) réinitialise la pastille affichée.*
+
+### Colours (Couleurs)
+
+**Scooter colour** (Couleur du scooter), **Details colour** (Couleur des détails) et **Shell colour** (Couleur de la coque), choisies avec le panneau de couleurs d'AltUI. Pour une compagne, **Colours** : Automatic (une paire qu'aucun autre compagnon n'a), Like Jodi (comme Jodi) ou Own (ses trois couleurs à elle).
+
+### Stickers (Autocollants)
+
+Onglets **Pods** (Nacelles), **Fender** (Garde-boue), **Neck** (Colonne), **Head** (Tête) et **Bag** (Sac) : un cercle et un rectangle sur chaque partie, 20 en tout, chacun avec **On** (Activé), **Picture** (Image), **Size** (Taille), deux positions et **Turn** (Rotation). Tous sont désactivés au départ.
+
+### Vos propres images
+
+**Sticker_1** à **Sticker_50** (.png ou .jpg) dans Saved/SaveGames/JodisScoot/Stickers/. Le mod y place deux exemples. Utilisez du PNG 8 bits ou du JPG (les PNG 16 bits affichent de mauvaises couleurs).
+
+### Miroir et nom
+
+**Right side = mirror of the left side** (Côté droit = miroir du côté gauche) copie les autocollants de gauche sur la droite. **Name on the bag** (Nom sur le sac) imprime un nom au dos du sac (16 lettres au maximum).
+
+![](images/bom.jpg)
+
+![](images/wall_ride.jpg)
+
 ## ★ · Touches en roulant
 
-*écrasement, klaxon et réplique joyeuse modifiables*
+*W A S D, Shift, Space suivent les touches du jeu*
 
 | | |
 |---|---|
@@ -298,13 +380,16 @@ Un scooter vide immobile au sol arrête sa physique jusqu'à ce que quelqu'un mo
 | Touches A / D | Diriger |
 | Touche Shift | Boost. En l'air : boost aérien, avec des flammes sortant des deux pots d'échappement |
 | Touche Space | Sauter. Sur un wall ride : sauter du mur. Maintenu contre un mur : l'escalader |
+| Space à nouveau en l'air | Figure : A / D maintenu = vrille, S maintenu = salto arrière, W = salto avant, rien = saut en étoile |
 | Atterrir avec A ou D maintenu | Drift. Relâchez pour un boost |
 | Clic molette, en l'air | Écrasement au sol |
 | Ctrl gauche (maintenu) | Se lever |
-| F | Phare |
+| F (touche Lampe torche) | Phare |
 | G | Klaxon (maintenu : les compagnons réapparaissent derrière vous dans un nuage) |
 | Z | Jodi dit quelque chose de joyeux |
+| K | Compagnons : descendre pour se battre / rester en selle |
 | Touche Use | Monter / descendre (maintenu, face au sac : ouvre la HyperBox) |
+| Armes et objets | Comme à pied : dégainer, viser, tirer, recharger, prendre pilules et boissons |
 
 ## ★ · Orders and the horn (Ordres et klaxon)
 
@@ -323,12 +408,12 @@ Un appui bref : un compagnon klaxonne en retour, parfois avec quelques mots. Mai
 | | |
 |---|---|
 | Vos réglages | Mémorisés entre les cartes et les redémarrages du jeu. Le « + » d'AltUI en haut de la page enregistre une combinaison comme tuile de préréglage (les préréglages ne gardent pas les touches). |
-| AltUI plus ancien | En dessous de 3.2.0, la capsule fait toujours BOM, mais aucun scooter n'en sort et un message vous demande de mettre AltUI à jour. |
+| AltUI plus ancien | En dessous de 3.4.0, la capsule fait toujours BOM, mais aucun scooter n'en sort et un message vous demande de mettre AltUI à jour. |
 | Drifts et menus | Ouvrir un menu en plein drift met fin au drift, sans le boost. |
 | La capsule | Une capsule posée au sol ressemble toujours à un Marker (l'objet du jeu dont elle est tirée). |
 | Touche d'écrasement | B ouvre toujours AltUI, c'est donc un mauvais choix pour l'écrasement. |
-| Corps | Le corps Standard roule sans problème, sur Jodi comme sur les compagnons. Avec SuperJodiCheat, Expanded Body Sliders ou un autre mod qui modifie le corps Standard, celle qui l'a se tient raide : mains hors des poignées, pieds hors des repose-pieds. Un corps converti pour AltUI roule sans problème. |
+| Corps | Avec SuperJodiCheat, Expanded Body Sliders ou un autre mod qui modifie le corps Standard, celle qui l'a se tient raide (mains hors des poignées, pieds hors des repose-pieds). Un corps converti pour AltUI roule sans problème. |
 
 ---
 
-<sub>Jodi's Scoot - Capsule 47 · nécessite Blueprint Loader et AltUI 3.2.0 ou plus récent · sans UE4SS</sub>
+<sub>Jodi's Scoot - Capsule 47 · nécessite Blueprint Loader et AltUI 3.4.0 ou plus récent · sans UE4SS</sub>
